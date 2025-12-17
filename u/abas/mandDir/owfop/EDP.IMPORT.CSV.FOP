@@ -155,7 +155,7 @@ EDP fehlerhaft! Bitte .err-File prfen
 !NOFILE
 .continue                                                       ?  G|edp ; G|batchmode ; U|xbFileDefined
 .box
-Keine Importdatei vorhanden. Bitte Dateinamen berprfen
+Keine Importdatei vorhanden. Bitte Dateinamen überprüfen
 .continue
 ..
 ..
